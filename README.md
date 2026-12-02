@@ -7,7 +7,13 @@ welcome to my profile
 - Minor, He/Him
 - Self-taught Hobbyist
 - Linux Larper
+- Monero Enthusiast
 - Anti-Vibecoding
+
+## Monero
+> Gotten back into XMR!!
+
+4Avt4bsWM3FUBTuMxEKCGPCmoVEM95YByWuL8JVqvqYoFoRQcxNhTyxfGAWzabhfy4f3SURFiz23XfhHL7xgFnvMSKjviAt
 
 ## Languages I know
 - Python
