@@ -1,12 +1,14 @@
 # hello!!
 welcome to my profile
 
+<img height=100 src="xmr.png"> <img height=100 src="archcrystal.webp"> <img height=100 src="rust mascot.png"> <img height=100 src="python.webp"> <img height=100 src="suspiciouslookingcharacter.PNG">
+
 ## About me
 - USA
 - Eastern Standard Time
 - Minor, He/Him
 - Self-taught Hobbyist
-- Linux Larper
+- Arch Linux (btw)
 - Monero Enthusiast
 - Anti-Vibecoding
 
